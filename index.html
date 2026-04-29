@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Maukah Engkau Masuk Surga Denganku?</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #87CEFA, #1E90FF);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+      text-align: center;
+      color: white;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      margin-bottom: 20px;
+    }
+
+    .buttons {
+      margin-top: 20px;
+      position: relative;
+    }
+
+    button {
+      padding: 12px 25px;
+      margin: 10px;
+      font-size: 16px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #yesBtn {
+      background-color: #00BFFF;
+      color: white;
+    }
+
+    #yesBtn:hover {
+      background-color: #009ACD;
+    }
+
+    #noBtn {
+      background-color: #4682B4;
+      color: white;
+      position: absolute;
+    }
+
+    .message {
+      margin-top: 20px;
+      font-size: 18px;
+      display: none;
+    }
+
+    .sticker {
+      font-size: 50px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="sticker">☁️😇💙</div>
+    <h1>Maukah engkau masuk surga denganku?</h1>
+
+    <div class="buttons">
+      <button id="yesBtn">Ya 💙</button>
+      <button id="noBtn">Tidak 😜</button>
+    </div>
+
+    <div class="message" id="message">
+      💖 Alhamdulillah! Semoga kita dipertemukan di surga-Nya 🤲💙
+    </div>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById("noBtn");
+    const yesBtn = document.getElementById("yesBtn");
+    const message = document.getElementById("message");
+
+    // Tombol "Tidak" kabur
+    noBtn.addEventListener("mouseover", () => {
+      const x = Math.random() * (window.innerWidth - 100);
+      const y = Math.random() * (window.innerHeight - 50);
+
+      noBtn.style.left = x + "px";
+      noBtn.style.top = y + "px";
+    });
+
+    // Jika tekan "Ya"
+    yesBtn.addEventListener("click", () => {
+      message.style.display = "block";
+    });
+  </script>
+
+</body>
+</html>
